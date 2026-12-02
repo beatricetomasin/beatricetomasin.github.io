@@ -6,5 +6,5 @@ I am a student at the University of Milan. I have a bachelor's degree in Languag
 
 Outside of work, you can find me on a mountain trail.<br> 
 
-Here you can find a link to my [CV](cv.pdf).
+Here you can find a link to my [CV](BT-cv.pdf).
 
