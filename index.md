@@ -1,4 +1,4 @@
-<img src="photo.jpg" alt="Photo of Beatrice" width="200">
+<img src="./imgs/photo.jpg" alt="Photo of Beatrice" width="200">
 
 **Very short Bio**
  
