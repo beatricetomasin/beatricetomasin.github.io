@@ -5,3 +5,10 @@
 <div align="left">
   <img src="./imgs/IMG_0807.jpeg" width="19%">
 </div>
+
+
+I am currently a student at the University of Milan.
+
+Here is my [LinkedIn](https://www.linkedin.com/in/beatrice-tomasin-0a44693b9) or [Instagram](https://www.instagram.com/beatricetomasin/).
+
+When I'm not studying, I enjoy hiking. I am also a pretty good cook.
